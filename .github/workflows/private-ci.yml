@@ -17,7 +17,7 @@ jobs:
 
   linux:
     name: Linux x64 (Debug)
-    runs-on: depot-ubuntu-latest-32
+    runs-on: ubuntu-latest
 
     env:
       IMAGE_TAG: tdesktop:centos_env
@@ -125,7 +125,7 @@ jobs:
 
   windows:
     name: Windows x64 (Debug)
-    runs-on: depot-windows-latest-32
+    runs-on: windows-latest
 
     env:
       PREPARE_PATH: "Telegram/build/prepare/prepare.py"
@@ -270,7 +270,7 @@ jobs:
 
   macos:
     name: macOS ${{ matrix.arch }} (Debug)
-    runs-on: depot-macos-latest
+    runs-on: macos-latest
 
     strategy:
       fail-fast: false

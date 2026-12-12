@@ -19,7 +19,7 @@ jobs:
 
   macos:
     name: macOS x86_64 (Release, 10.13 gate)
-    runs-on: depot-macos-latest
+    runs-on: macos-latest
 
     env:
       TDESKTOP_MAC_TOOLCHAIN: system

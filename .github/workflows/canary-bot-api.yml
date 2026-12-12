@@ -26,7 +26,7 @@ jobs:
 
   build:
     name: Build and push
-    runs-on: depot-ubuntu-latest-32
+    runs-on: ubuntu-latest
     environment: canary
 
     steps:
